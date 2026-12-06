@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FleetPro – Fleet Management System</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- LOGIN / REGISTER -->
+<section id="auth">
+  <div class="auth-card">
+    <h1>🚚 FleetPro</h1>
+    <p class="muted">Fleet management made simple</p>
+    <form id="authForm">
+      <input id="aName" placeholder="Full name" class="reg-only" hidden>
+      <input id="aEmail" type="email" placeholder="Email" required>
+      <input id="aPass" type="password" placeholder="Password" required minlength="4">
+      <button class="btn" id="authBtn">Login</button>
+    </form>
+    <p class="muted"><a href="#" id="toggleAuth">New here? Register</a></p>
+    <p class="muted small">Demo: admin@fleetpro.com / admin123</p>
+    <p class="error" id="authErr"></p>
+  </div>
+</section>
+
+<!-- APP -->
+<div id="app" hidden>
+  <aside id="sidebar">
+    <div class="logo">🚚 FleetPro</div>
+    <nav>
+      <a href="#" data-page="dashboard">📊 Dashboard</a>
+      <a href="#" data-page="vehicles">🚗 Vehicles</a>
+      <a href="#" data-page="drivers">🧑‍✈️ Drivers</a>
+      <a href="#" data-page="assignment">🔗 Assignment</a>
+      <a href="#" data-page="maintenance">🛠️ Maintenance</a>
+      <a href="#" data-page="fuel">⛽ Fuel</a>
+      <a href="#" data-page="reports">📈 Reports</a>
+    </nav>
+    <button class="btn" id="sideLogout">🚪 Logout</button>
+  </aside>
+  <div id="main">
+    <header>
+      <button id="menuBtn" class="icon-btn">☰</button>
+      <h2 id="pageTitle">Dashboard</h2>
+      <div class="top-right">
+        <button id="themeBtn" class="icon-btn" title="Toggle dark mode">🌙</button>
+        <span id="userName"></span>
+        <button class="btn small" id="logoutBtn">Logout</button>
+      </div>
+    </header>
+    <main id="content"></main>
+  </div>
+</div>
+
+<dialog id="modal">
+  <form id="modalForm" method="dialog">
+    <h3 id="modalTitle"></h3>
+    <div id="modalFields"></div>
+    <div class="actions">
+      <button type="button" class="btn ghost" id="cancelBtn">Cancel</button>
+      <button class="btn" value="ok">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
