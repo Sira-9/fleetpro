@@ -67,7 +67,7 @@ fleetpro/
 ![Reports](screenshots/08-reports.png)
 
 ### Dark Mode
-![Dark Mode](screenshots/09-dark-mode.png)
+![Dark Mode](screenshots/09-light.png)
 
 
 ## Author
