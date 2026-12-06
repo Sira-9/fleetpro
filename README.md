@@ -58,7 +58,7 @@ fleetpro/
 ![Assignment](screenshots/assignment.png)
 
 ### Maintenance
-![Maintenance](screenshots/maintenance.png)
+![Maintenance](screenshots/maintainace.png)
 
 ### Fuel
 ![Fuel](screenshots/fuel.png)
