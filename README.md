@@ -64,7 +64,7 @@ fleetpro/
 ![Fuel](screenshots/fuel.png)
 
 ### Reports
-![Reports](screenshots/reports.png)
+![Reports](screenshots/report.png)
 
 ### Dark Mode
 ![Dark Mode](screenshots/light.png)
