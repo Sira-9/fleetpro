@@ -42,7 +42,32 @@ fleetpro/
 
 ## Screenshots
 
+### Login
+![Login](screenshots/01-login.png)
 
+### Dashboard
+![Dashboard](screenshots/02-dashboard.png)
+
+### Vehicles
+![Vehicles](screenshots/03-vehicles.png)
+
+### Drivers
+![Drivers](screenshots/04-drivers.png)
+
+### Assignment
+![Assignment](screenshots/05-assignment.png)
+
+### Maintenance
+![Maintenance](screenshots/06-maintenance.png)
+
+### Fuel
+![Fuel](screenshots/07-fuel.png)
+
+### Reports
+![Reports](screenshots/08-reports.png)
+
+### Dark Mode
+![Dark Mode](screenshots/09-dark-mode.png)
 
 
 ## Author
